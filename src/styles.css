@@ -39,8 +39,7 @@ button { font: inherit; }
   justify-content: space-between;
 }
 .wordmark { display: inline-flex; align-items: center; gap: 9px; font-size: 18px; font-weight: 800; letter-spacing: -0.04em; }
-.wordmark-mark { width: 22px; height: 22px; display: grid; place-items: center; border-radius: 50%; background: var(--blue); }
-.wordmark-mark span { width: 9px; height: 9px; border-radius: 50%; border: 2px solid #fff; border-right-color: transparent; transform: rotate(-35deg); }
+.wordmark-mark { width: 22px; height: 22px; display: block; }
 .desktop-nav { display: flex; align-items: center; gap: 28px; font-size: 13px; font-weight: 650; }
 .desktop-nav > a { display: inline-flex; align-items: center; gap: 6px; }
 .desktop-nav > a:not(.nav-cta):hover { color: var(--blue); }

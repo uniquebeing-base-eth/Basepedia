@@ -177,7 +177,7 @@ export default function App() {
       <header className="site-header">
         <div className="nav-shell">
           <a className="wordmark" href="#overview" aria-label="Basepedia home" onClick={closeMenu}>
-            <span className="wordmark-mark"><span /></span>
+            <img className="wordmark-mark" src="/basepedia-mark.svg" alt="" aria-hidden="true" />
             Basepedia
           </a>
 
@@ -401,7 +401,7 @@ export default function App() {
         <div className="footer-inner">
           <div className="footer-brand">
             <a className="wordmark" href="#overview">
-              <span className="wordmark-mark"><span /></span>
+              <img className="wordmark-mark" src="/basepedia-mark.svg" alt="" aria-hidden="true" />
               Basepedia
             </a>
             <p>Open-source Agent Skills for building on Base.</p>
